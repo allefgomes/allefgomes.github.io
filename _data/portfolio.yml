@@ -2,11 +2,12 @@
 # Dates are YYYY.MM. A job with no `to` is the current one. Keep claims in step with cv/index.html.
 en:
   hero:
-    eyebrow: Senior Full-Stack Engineer, Ruby on Rails and React
+    eyebrow: "Full-stack, about 9 years in production, Fortaleza, Brazil"
     spec_head: At a glance
-    title_pre: "Rails systems, built to stay in "
-    title_mark: production.
-    sub: About 9 years building and maintaining production web systems end to end, mostly in Ruby on Rails with React, Sidekiq and PostgreSQL. I run them in Docker and maintain legacy systems that have been live for 14 to 16 years.
+    title_pre: "Senior "
+    title_mark: Rails and React
+    title_post: " engineer."
+    sub: I build and maintain production web systems end to end in Ruby on Rails, React, Sidekiq and PostgreSQL, including legacy systems that have been live for 14 to 16 years.
     cta_work: See the work
     cta_cv: Download CV
     cta_contact: Get in touch
@@ -120,11 +121,12 @@ en:
 
 pt:
   hero:
-    eyebrow: Engenheiro Full-Stack Sênior, Ruby on Rails e React
+    eyebrow: "Full-stack, cerca de 9 anos em produção, Fortaleza, Brasil"
     spec_head: Em resumo
-    title_pre: "Sistemas Rails, feitos para ficar em "
-    title_mark: produção.
-    sub: Cerca de 9 anos construindo e mantendo sistemas web em produção de ponta a ponta, principalmente em Ruby on Rails com React, Sidekiq e PostgreSQL. Rodo esses sistemas em Docker e mantenho sistemas legados que estão no ar há 14 a 16 anos.
+    title_pre: "Engenheiro sênior de "
+    title_mark: Rails e React
+    title_post: "."
+    sub: Construo e mantenho sistemas web em produção de ponta a ponta com Ruby on Rails, React, Sidekiq e PostgreSQL, incluindo sistemas legados que estão no ar há 14 a 16 anos.
     cta_work: Ver projetos
     cta_cv: Baixar CV
     cta_contact: Fale comigo

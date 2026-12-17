@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{% if page.title %}{{ page.title }} - {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <title>{% if page.title %}{{ page.title }} - {{ site.title }}{% else %}{{ t.title }}{% endif %}</title>
   <meta name="description" content="{{ desc | strip }}">
   <!-- Google AdSense site verification (conta ca-pub-8137413810971809) -->
   <meta name="google-adsense-account" content="ca-pub-8137413810971809">
 
   <meta content="{{ site.title }}" property="og:site_name">
-  <meta content="{{ page.title | default: site.title }}" property="og:title">
+  <meta content="{{ page.title | default: t.title }}" property="og:title">
   <meta content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}" property="og:type">
   <meta content="{{ desc | strip }}" property="og:description">
   <meta content="{{ site.url }}{{ page.url }}" property="og:url">
@@ -22,7 +22,7 @@
   <meta content="{{ tag }}" property="article:tag">
   {%- endfor %}
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{{ page.title | default: site.title }}">
+  <meta name="twitter:title" content="{{ page.title | default: t.title }}">
   <meta name="twitter:description" content="{{ desc | strip }}">
   <meta name="twitter:image:src" content="{{ site.url }}{{ site.baseurl }}/assets/img/{{ share_img }}">
 

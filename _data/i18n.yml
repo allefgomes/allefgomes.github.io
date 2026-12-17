@@ -3,6 +3,7 @@ en:
   html_lang: en
   locale: en-US
   label: English
+  title: "Allef Gomes, Senior Full-Stack Engineer (Ruby on Rails, React)"
   base: ""
   description: Allef Gomes is a senior full-stack engineer working in Ruby on Rails and React, with about 9 years of production web systems. He works remotely from Brazil as a contractor.
   role: Senior Full-Stack Engineer · Ruby on Rails and React · Brazil
@@ -42,6 +43,7 @@ pt:
   html_lang: pt-BR
   locale: pt-BR
   label: Português
+  title: "Allef Gomes, Engenheiro Full-Stack Sênior (Ruby on Rails, React)"
   base: /pt
   description: Allef Gomes é engenheiro full-stack sênior em Ruby on Rails e React, com cerca de 9 anos de sistemas web em produção. Trabalha remoto do Brasil, como PJ.
   role: Engenheiro Full-Stack Sênior · Ruby on Rails e React · Brasil
