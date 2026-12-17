@@ -1,0 +1,114 @@
+---
+layout: null
+permalink: /cv/
+---
+<!DOCTYPE html>
+<!-- Source of assets/allef-gomes-cv.pdf. Regenerate the PDF after editing (see README). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ site.author }}, CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:14mm 15mm}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:800px;padding:32px 24px;font:400 10.5pt/1.42 "Newsreader",Georgia,serif;color:#17191C;background:#fff}
+@media print{body{padding:0;max-width:none}}
+h1{margin:0;font:600 26pt/1 "Fraunces",Georgia,serif;letter-spacing:-.02em}
+.role{margin:4px 0 6px;font-size:12.5pt}
+.meta{margin:0;font:400 8.5pt/1.5 "IBM Plex Mono",monospace;color:#46645A}
+.meta a{color:inherit;text-decoration:none}
+h2{margin:16px 0 6px;padding-bottom:3px;border-bottom:2px solid #FEB52B;font:500 8.5pt/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+p{margin:0 0 6px}
+ul{margin:0 0 6px;padding-left:15px}
+li{margin:0 0 2px}
+.job{margin-top:9px}
+.job h3,.job .at{break-after:avoid}
+li{break-inside:avoid}
+.job h3{display:flex;justify-content:space-between;gap:12px;margin:0;font-size:11pt;font-weight:600}
+.job h3 span{font:400 8.5pt/1.6 "IBM Plex Mono",monospace;color:#46645A;white-space:nowrap}
+.job .at{margin:0 0 3px;font-style:italic;color:#46645A}
+.skills li b{font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <h1>{{ site.author }}</h1>
+  <p class="role">Senior Full-Stack Engineer | Ruby on Rails &amp; React</p>
+  <p class="meta">Fortaleza, Brazil | Remote from Brazil (GMT-3), US, Canada and Europe time zones</p>
+  <p class="meta"><a href="mailto:{{ site.social-email }}">{{ site.social-email }}</a> | <a href="https://www.linkedin.com/in/{{ site.social-linkedin }}/">linkedin.com/in/{{ site.social-linkedin }}</a> | <a href="https://github.com/{{ site.social-github }}">github.com/{{ site.social-github }}</a></p>
+</header>
+
+<h2>Summary</h2>
+<p>Senior full-stack engineer with about 9 years of experience, specializing in Ruby on Rails and React production systems, and Rails team architect since 2020 across 5+ Rails and 3 React applications. End-to-end ownership of complex initiatives: architecture and scalability, relational data modeling, REST API design, performance and security. Daily AI-assisted development with Claude Code and Codex; currently studying AI Engineering (evaluation, prompt engineering, RAG and agents).</p>
+
+<h2>Core skills</h2>
+<ul class="skills">
+  <li><b>Backend:</b> Ruby on Rails, REST APIs, third-party integrations, Sidekiq, Redis, Node.js, Keycloak / OAuth2, Elixir / Phoenix</li>
+  <li><b>Frontend &amp; Mobile:</b> React, React Native, Hotwire (Turbo, Stimulus; 4+ years), Angular, Ionic, Bootstrap, design systems, HTML, CSS, JavaScript</li>
+  <li><b>Data:</b> PostgreSQL, MySQL, Oracle, PostGIS</li>
+  <li><b>Quality &amp; DevOps:</b> automated unit testing, Git, GitLab CI/CD, Jenkins, Docker, Kubernetes, Red Hat OpenShift, Helm, Trivy, k6 load testing, OpenAPI / Swagger, Kibana; AI-assisted development with Claude Code and Codex</li>
+</ul>
+
+<h2>Experience</h2>
+<div class="job">
+  <h3>Prefeitura de Fortaleza, Secretaria de Finanças<span>Sep 2020 – Present</span></h3>
+  <p class="at">Senior Full-Stack Engineer / Rails Team Architect</p>
+  <ul>
+    <li>Act as analyst, developer and architect across 5+ Ruby on Rails applications (one with Node.js) and 3 React applications; make and explain technical decisions, support the tech lead, and mentor the team's interns (about 6 so far).</li>
+    <li>Maintain and improve a self-hosted Jitsi video-call platform (Rails, 2 React apps, Node.js) supporting 6,000–6,500 meetings per month; moved the React apps from development mode to production mode, improving performance, delivery and security.</li>
+    <li>Proposed and built a demand prioritization platform integrated with the Jira API (Rails, PostgreSQL, Sidekiq/Redis, Keycloak OAuth2), giving business users access to prioritize and comment on demands without Jira licenses; working prototype in about 2 days, now in production with about 150 users.</li>
+    <li>Led a vulnerability-remediation effort: collected the data, identified the most impacted applications with the tech lead, presented the plan to business stakeholders and secured approval. Findings dropped from about 4,500 to about 400, with no critical or highest-severity issues remaining.</li>
+    <li>Introduced Docker for Rails applications, the organization's first OpenAPI/Swagger API documentation, Trivy image scanning, and GitLab CI/CD pipelines running unit tests, lint and vulnerability checks.</li>
+    <li>Created k6 load-test scripts; stress testing showed a ticketing API's server was undersized, so I migrated it to Red Hat OpenShift with Kubernetes and Helm to scale for high concurrent demand.</li>
+    <li>Took over an unfinished inherited Rails API and delivered it within two months; it has run stably since, with its last maintenance request about two years ago.</li>
+    <li>Built an internal QR Code service used across all department documents; created the team's design system.</li>
+    <li>Maintain long-lived legacy systems (14–16 years in production), including a legacy geolocation platform (Oracle, PostGIS, MapServer); use AI assistance to add unit tests and prepare future migrations.</li>
+  </ul>
+</div>
+<div class="job">
+  <h3>Lampp-IT<span>Apr 2019 – Aug 2020</span></h3>
+  <p class="at">Full-Stack Developer</p>
+  <ul>
+    <li>Built internal systems for state government agencies, including high-throughput Rails applications using Sidekiq and Redis queues.</li>
+    <li>Built an emergency alert application for authorities (React, Ruby on Rails, Node.js) with real-time capture of audio, photos, video and location for a monitored response center.</li>
+    <li>Delivered a Java application integrated with a Flutter app for citizens to track their court cases, and improved the UX/UI of a Rails notary-office management system.</li>
+    <li>Raised unit-test coverage incrementally on three projects that started below 30%, working within Jenkins CI/CD pipelines.</li>
+  </ul>
+</div>
+<div class="job">
+  <h3>Rubert Tecnologia<span>Nov 2018 – Apr 2019</span></h3>
+  <p class="at">Junior Developer</p>
+  <ul>
+    <li>Developed the Android app (React Native) for a large business-fair performance platform, used by entrepreneurs to record sales and negotiations with buyer confirmation.</li>
+    <li>Built automatically updated dashboards shown on 6–7 event displays (Raspberry Pi), polling a Ruby on Rails API every 30 seconds; proposed Docker and React for the project with the team.</li>
+  </ul>
+</div>
+<div class="job">
+  <h3>3IT Consultoria<span>Jan 2018 – Oct 2018</span></h3>
+  <p class="at">Intern, then Junior Developer</p>
+  <ul>
+    <li>Maintained AngularJS / Angular and Ruby on Rails systems with PostgreSQL; built an Ionic mobile app consuming the Rails API, including streamed upload of large photos and documents.</li>
+    <li>Maintained PHP, Joomla and WordPress sites backed by MySQL.</li>
+  </ul>
+</div>
+<div class="job">
+  <h3>Freelance<span>Sep 2016 – Feb 2018</span></h3>
+  <p class="at">Mobile Developer</p>
+  <ul>
+    <li>Developed three Ionic mobile applications (clinic, car rental and coupons) in partnership with another developer, including an Angular dashboard and PHP backend for the clinic app.</li>
+  </ul>
+</div>
+
+<h2>Additional production systems</h2>
+<p>Three production systems with Elixir and Phoenix backends, including an Android game published on the Play Store.</p>
+
+<h2>Education</h2>
+<p>Bachelor's degree (four-year), 2019 | Postgraduate specialization in Agile Software Engineering</p>
+
+<h2>Languages</h2>
+<p>Portuguese, Native | English, Professional working proficiency</p>
+</body>
+</html>

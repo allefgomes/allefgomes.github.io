@@ -21,7 +21,7 @@ en:
   blog:
     kicker: Blog
     title: Notes from production.
-    intro: What I learn day to day — Elixir, Rails, Docker, servers and the occasional talk.
+    intro: "What I learn day to day: Elixir, Rails, Docker, servers and the occasional talk."
     read_post: Read post
     min_read: min read
     empty: No posts yet.
@@ -31,6 +31,8 @@ en:
     newer: Newer →
     all: ← All posts
     more: More posts
+    date: Published
+    length: Length
   tags:
     kicker: Tags
     title: Browse by topic.
@@ -58,7 +60,7 @@ pt:
   blog:
     kicker: Blog
     title: Notas de produção.
-    intro: O que aprendo no dia a dia — Elixir, Rails, Docker, servidores e uma palestra de vez em quando.
+    intro: "O que aprendo no dia a dia: Elixir, Rails, Docker, servidores e uma palestra de vez em quando."
     read_post: Ler post
     min_read: min de leitura
     empty: Nenhum post ainda.
@@ -68,6 +70,8 @@ pt:
     newer: Próximo →
     all: ← Todos os posts
     more: Mais posts
+    date: Publicado
+    length: Leitura
   tags:
     kicker: Tags
     title: Navegue por tema.

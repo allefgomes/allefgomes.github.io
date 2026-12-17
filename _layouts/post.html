@@ -16,39 +16,45 @@ layout: default
   <div class="wrap">
     <header class="post-head">
       <p class="kicker"><a href="{{ site.baseurl }}{{ base }}/blog/"><b>←</b> {{ t.post.back }}</a></p>
-      <h1 class="post-title split will-reveal">{{ page.title }}</h1>
-      {% if page.description %}<p class="post-desc will-reveal fade">{{ page.description }}</p>{% endif %}
-      <div class="post-meta will-reveal">
-        <span class="meta"><b>{{ page.date | date: '%Y.%m.%d' }}</b>{{ words | plus: 250 | divided_by: 250 }} {{ t.blog.min_read }}</span>
-        {% if page.tags.size > 0 %}
-        <ul class="tags">{% for tag in page.tags %}<li><a class="tag" href="{{ site.baseurl }}{{ base }}/tags/#{{ tag | slugify }}"># {{ tag }}</a></li>{% endfor %}</ul>
-        {% endif %}
-      </div>
+      <h1 class="post-title rv">{{ page.title }}</h1>
+      {% if page.description %}<p class="post-desc rv">{{ page.description }}</p>{% endif %}
     </header>
 
-    {% if page.img %}
-    <figure class="cover will-reveal">
-      <div class="cover-bar"><i></i><i></i><i></i><span>allefgomes.github.io{{ page.url }}</span></div>
-      <div class="cover-img">
-        <img src="{{ "/assets/img/" | prepend: site.baseurl | append: page.img }}" alt="{{ page.title }}">
-        <div class="reveal-mask"></div>
+    <div class="post-grid">
+      <aside class="post-meta rv">
+        <dl>
+          <div><dt>{{ t.post.date }}</dt><dd><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time></dd></div>
+          <div><dt>{{ t.post.length }}</dt><dd>{{ words | plus: 250 | divided_by: 250 }} {{ t.blog.min_read }}</dd></div>
+        </dl>
+        {% if page.tags.size > 0 %}
+        <ul class="tags">{% for tag in page.tags %}<li><a class="tag" href="{{ site.baseurl }}{{ base }}/tags/#{{ tag | slugify }}">{{ tag }}</a></li>{% endfor %}</ul>
+        {% endif %}
+      </aside>
+
+      <div>
+        {% if page.img %}
+        <figure class="cover rv">
+          <div class="cover-img">
+            <img src="{{ "/assets/img/" | prepend: site.baseurl | append: page.img }}" alt="{{ page.title }}">
+          </div>
+          {% if page.fig-caption %}<figcaption>{{ page.fig-caption }}</figcaption>{% endif %}
+        </figure>
+        {% endif %}
+
+        <div class="prose">
+          {{ content }}
+        </div>
+
+        <footer class="post-foot">
+          {% if older or newer %}
+          <nav class="post-nav" aria-label="{{ t.post.more }}">
+            {% if older %}<a class="prev" href="{{ site.baseurl }}{{ older.url }}"><small>{{ t.post.older }}</small><b>{{ older.title }}</b></a>{% endif %}
+            {% if newer %}<a class="next" href="{{ site.baseurl }}{{ newer.url }}"><small>{{ t.post.newer }}</small><b>{{ newer.title }}</b></a>{% endif %}
+          </nav>
+          {% endif %}
+          <div><a class="btn" href="{{ site.baseurl }}{{ base }}/blog/">{{ t.post.all }}</a></div>
+        </footer>
       </div>
-      {% if page.fig-caption %}<figcaption>{{ page.fig-caption }}</figcaption>{% endif %}
-    </figure>
-    {% endif %}
-
-    <div class="prose">
-      {{ content }}
     </div>
-
-    <footer class="post-foot">
-      {% if older or newer %}
-      <nav class="post-nav" aria-label="{{ t.post.more }}">
-        {% if older %}<a class="card prev will-reveal" href="{{ site.baseurl }}{{ older.url }}"><small>{{ t.post.older }}</small><b>{{ older.title }}</b></a>{% endif %}
-        {% if newer %}<a class="card next will-reveal" href="{{ site.baseurl }}{{ newer.url }}"><small>{{ t.post.newer }}</small><b>{{ newer.title }}</b></a>{% endif %}
-      </nav>
-      {% endif %}
-      <div><a class="btn magnetic" href="{{ site.baseurl }}{{ base }}/blog/">{{ t.post.all }}</a></div>
-    </footer>
   </div>
 </article>

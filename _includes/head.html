@@ -35,18 +35,14 @@
   <link rel="icon" href="{{ "/assets/img/favicon/favicon.ico" | prepend: site.baseurl }}" sizes="48x48">
   <link rel="icon" href="{{ "/assets/img/favicon/favicon.svg" | prepend: site.baseurl }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ "/assets/img/favicon/apple-touch-icon.png" | prepend: site.baseurl }}">
-  <meta name="theme-color" content="#0D0D0D">
+  <meta name="theme-color" content="#F1EEE6">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ "/assets/css/base.css" | prepend: site.baseurl }}">
-  <link rel="stylesheet" href="{{ "/assets/css/" | prepend: site.baseurl | append: page_kind | append: ".css" }}">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,0..100&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "/assets/css/site.css" | prepend: site.baseurl }}">
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
-  <script src="{{ "/assets/js/" | prepend: site.baseurl | append: page_kind | append: ".js" }}" defer></script>
+  <script src="{{ "/assets/js/site.js" | prepend: site.baseurl }}" defer></script>
   <script>
     document.documentElement.classList.add('js');
     // Remember the reader's language; a returning Portuguese reader landing on the English home goes to /pt/.

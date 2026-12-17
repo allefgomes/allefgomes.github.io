@@ -8,11 +8,11 @@ layout: main
 {%- assign tag_words = tag_words | uniq | sort_natural -%}
 
 <div class="sec-head">
-  <div><p class="kicker"><b>03</b> {{ t.tags.kicker }}</p><h1 class="h2 split will-reveal">{{ t.tags.title }}</h1></div>
-  <p class="will-reveal fade">{{ t.tags.intro }}</p>
+  <div><p class="kicker"><b>&middot;</b> {{ t.tags.kicker }}</p><h1 class="h2 rv">{{ t.tags.title }}</h1></div>
+  <p class="rv">{{ t.tags.intro }}</p>
 </div>
 
-<ul class="tags tag-cloud will-reveal">
+<ul class="tags tag-cloud rv">
   {%- for tag in tag_words %}
   {%- assign tagged = posts | where_exp: 'p', 'p.tags contains tag' %}
   <li><a href="#{{ tag | slugify }}" class="tag">{{ tag }} <span>{{ tagged.size }}</span></a></li>
@@ -21,7 +21,7 @@ layout: main
 
 {%- for tag in tag_words %}
 {%- assign tagged = posts | where_exp: 'p', 'p.tags contains tag' %}
-<section class="tag-group will-reveal" id="{{ tag | slugify }}">
+<section class="tag-group rv" id="{{ tag | slugify }}">
   <h2>{{ tag }}<span>{{ tagged.size }}</span></h2>
   <ul>
     {%- for post in tagged %}

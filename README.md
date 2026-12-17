@@ -24,11 +24,13 @@ English is the default; Portuguese lives under `/pt/`. The EN/PT switch in the n
 
 | | English | Português |
 |---|---|---|
-| Portfolio | `index.html` | `pt/index.html` |
+| Portfolio | `_data/portfolio.yml` → `en:` | `_data/portfolio.yml` → `pt:` |
 | Posts | `_posts/<category>/<date>-<slug>.md` → `/<slug>/` | `pt/_posts/<category>/<date>-<slug>.md` → `/pt/<slug>/` |
 | Blog list / tags | `blog/index.html`, `tags.html` | `pt/blog/index.html`, `pt/tags.html` |
 | UI text (nav, labels) | `_data/i18n.yml` → `en:` | `_data/i18n.yml` → `pt:` |
 
 To publish a post in both languages, create the two files with the **same filename** (so they share the slug) — one in `_posts/`, one in `pt/_posts/`. If a post exists in only one language, the switch sends readers to the other language's blog list instead.
 
-Styles: `assets/css/base.css` holds the shared palette and shell; `portfolio.css` and `blog.css` hold page-specific styles.
+Styles and scripts: `assets/css/site.css` and `assets/js/site.js` serve every page. Portfolio text lives in `_data/portfolio.yml` (en and pt), rendered by `_layouts/portfolio.html`.
+
+CV: `cv/index.html` is the source of `assets/allef-gomes-cv.pdf`. After editing it, serve the built site and print it with headless Chrome: `chrome --headless=new --no-pdf-header-footer --print-to-pdf=assets/allef-gomes-cv.pdf http://localhost:4000/cv/`.

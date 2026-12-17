@@ -1,0 +1,237 @@
+# Portfolio content per language. _layouts/portfolio.html renders it; index.html and pt/index.html hold only front matter.
+# Dates are YYYY.MM. A job with no `to` is the current one. Keep claims in step with cv/index.html.
+en:
+  hero:
+    eyebrow: Senior Full-Stack Engineer, Ruby on Rails and React
+    spec_head: At a glance
+    title_pre: "Rails systems, built to stay in "
+    title_mark: production.
+    sub: About 9 years building and maintaining production web systems end to end, mostly in Ruby on Rails with React, Sidekiq and PostgreSQL. I run them in Docker and maintain legacy systems that have been live for 14 to 16 years.
+    cta_work: See the work
+    cta_cv: Download CV
+    cta_contact: Get in touch
+    spec:
+      - [Role, Senior full-stack engineer]
+      - [Based in, "Fortaleza, Brazil"]
+      - [Time zone, "UTC−3, works with US, Canada and Europe"]
+      - [English, B2/C1]
+      - [Main stack, "Rails, React, PostgreSQL"]
+      - [Notice period, "15 days, negotiable"]
+      - [Available for, Remote contract work]
+  figures:
+    - { num: "6,000+", label: meetings a month on the video service platform I maintain for Fortaleza City Hall }
+    - { num: "−91%", label: "security findings, from 4,500 to about 400, with none critical or high left" }
+    - { num: "~150", label: "users on the demand-prioritization system I built, prototyped in about 2 days" }
+    - { num: "~6", label: interns I have mentored on the Rails team }
+  stack:
+    kicker: Stack
+    title: Tools I ship with.
+    intro: Rails is my main stack. The rest is what I use to deploy, test and secure it.
+    rows:
+      - { label: Primary ecosystem, name: Ruby on Rails, items: [Ruby on Rails, Hotwire, Sidekiq, Redis, REST APIs, Third-party integrations], note: Hotwire for 4+ years. }
+      - { label: Front end, name: React and TypeScript, items: [React, TypeScript, JavaScript, Node.js, Bootstrap], note: I built the design system my team's interfaces follow. }
+      - { label: Also in production, name: Elixir / Phoenix, items: [Elixir, Phoenix, LiveView, Kotlin], note: "Three systems in production, including an Android game on Google Play." }
+      - { label: Data, name: Relational and spatial, items: [PostgreSQL, PostGIS, Oracle, MySQL] }
+      - { label: Infrastructure, name: Containers and pipelines, items: [Docker, Red Hat OpenShift, Kubernetes, Helm, GitLab CI/CD, Jenkins] }
+      - { label: Quality and security, name: Tests and scans, items: [Trivy, k6, OpenAPI / Swagger, Kibana, Keycloak / OAuth2, TDD] }
+      - { label: AI-assisted, name: Daily tools, items: [Claude Code, Codex], note: "I use them for CVE fixes, prototypes and unit tests for legacy code. I am studying AI Engineering: evaluation, prompt engineering, RAG and agents." }
+      - { label: How I work, name: Practices, items: [Code reviews, Mentoring, Stakeholder communication, Legacy maintenance] }
+  experience:
+    kicker: Experience
+    title: Nine years in production.
+    intro: Freelance mobile apps first, then systems for state agencies, and since 2020 the Rails team at Fortaleza City Hall.
+    now: now
+    jobs:
+      - company: Fortaleza City Hall
+        from: "2020.09"
+        role: Senior Full-Stack Engineer / Rails Team Architect
+        summary: I work as analyst, developer and architect on 5+ Rails apps and 3 React apps at the Finance Secretariat. I make the team's technical decisions and explain them to the developers. I also support the tech lead and have mentored about 6 interns.
+        points:
+          - I cut security findings from 4,500 to about 400, with none critical or high left. I gathered data across the team's systems, presented a remediation plan to the business and got it approved. Three systems are done.
+          - I built a demand-prioritization system on the Jira API so business users without Jira licenses can rank and comment on requests. The prototype took about 2 days, and it now has about 150 users.
+          - I wrote k6 load tests for the ticket-sales API. They showed its server was too small, so I moved the API to OpenShift with Kubernetes and Helm.
+          - I maintain the video service platform, with 6,000 to 6,500 meetings a month. It runs on Rails, 2 React apps, Node.js and a self-hosted Jitsi. I moved its React apps from development mode to production builds.
+          - I introduced the company's first OpenAPI docs, containerized the Rails apps with Docker, and set up GitLab pipelines with tests, lint and Trivy image scans.
+          - I maintain systems 14 to 16 years old, including a geospatial platform on Oracle, PostGIS and MapServer, and use AI to add tests before they migrate.
+          - I built an internal QR Code service in Quarkus that every document of the department uses.
+        tools: [Rails, React, Node.js, Sidekiq, Redis, PostgreSQL, Oracle, Docker, OpenShift, Helm, GitLab CI/CD, Trivy, k6]
+      - company: Lampp-IT
+        from: "2019.04"
+        to: "2020.08"
+        role: Full-Stack Developer
+        summary: I built web and mobile systems for state government agencies.
+        points:
+          - I used Rails with Sidekiq and Redis for high-volume background processing.
+          - I built an emergency-alert mobile app for public authorities that captured location, audio, photos and video.
+          - I raised unit test coverage on three projects that started below 30%.
+        tools: [Rails, Sidekiq, Redis, React, Node.js, Java, Flutter, Jenkins]
+      - company: Rubert Tecnologia
+        from: "2018.11"
+        to: "2019.04"
+        role: Junior Developer
+        points:
+          - I built the platform for a large business fair. Exhibitors recorded deals in a React Native Android app backed by a Rails API.
+          - Raspberry Pi devices showed the results on 6 to 7 screens and refreshed them every 30 seconds.
+          - I proposed adopting Docker and React, and the team agreed.
+        tools: [Rails, React, React Native, Docker, Raspberry Pi]
+      - company: 3IT Consultoria
+        from: "2018.01"
+        to: "2018.10"
+        role: Intern, then Junior Developer
+        points:
+          - I maintained Rails, AngularJS and Angular applications on PostgreSQL.
+          - I built an Ionic mobile version of the web system on the Rails API, with streaming uploads for large files.
+        tools: [Rails, Angular, Ionic, PostgreSQL, PHP]
+      - company: Freelance
+        from: "2016.09"
+        to: "2018.02"
+        role: Mobile Developer
+        points:
+          - I built three Ionic apps with another developer, for a clinic, a car rental company and a coupon business. For the clinic app we also built the PHP back end and an Angular dashboard.
+        tools: [Ionic, Angular, PHP]
+    education_label: Education
+    education:
+      - { when: "2022", what: Postgraduate specialization in Agile Software Engineering }
+      - { when: "2019", what: "Bachelor's degree, four-year" }
+  projects:
+    kicker: Projects
+    title: Built, shipped, still running.
+    intro: Four pieces of work in production today.
+    items:
+      - { where: Fortaleza City Hall, name: Security remediation, text: "I fixed CVEs across the video service platform and the team's most important systems. I ranked the systems with data, and the business approved the plan.", num: "−91%", num_label: "findings, none critical or high left", tools: [Trivy, Rails, React, Node.js, AI-assisted] }
+      - { where: Fortaleza City Hall, name: Demand prioritization on the Jira API, text: "Business users without Jira licenses rank and comment on requests here. A business user acts as product owner, and I add features as users request them.", num: "~150", num_label: users in production, tools: [Rails, PostgreSQL, Sidekiq, Redis, Keycloak, Jira API] }
+      - { where: Fortaleza City Hall, name: Video service platform, text: "Citizens and companies meet over video on a self-hosted Jitsi. I maintain the platform and moved its React apps to production builds.", num: "6,000+", num_label: meetings a month, tools: [Rails, React, Node.js, Jitsi, WebRTC] }
+      - { where: Side project, name: Futebol de Prego, text: "An Android game in Kotlin with an Elixir back end. It is one of my three Elixir/Phoenix systems in production, next to a church-management SaaS and an events platform delivered under contract.", num: "~100", num_label: players on Google Play, tools: [Kotlin, Elixir, Phoenix, PostgreSQL] }
+  writing:
+    kicker: Writing
+    title: Latest notes.
+    all: All posts
+  contact:
+    kicker: Contact
+    title: Hiring a Rails contractor?
+    text: I like working on systems that are already in production, with teams that care about tests. I work remotely from Brazil as a contractor.
+    copy: Copy
+    open: Open
+    download: Download
+    email: Email
+    phone: Phone / WhatsApp
+    cv: CV
+    cv_note: PDF, English
+
+pt:
+  hero:
+    eyebrow: Engenheiro Full-Stack Sênior, Ruby on Rails e React
+    spec_head: Em resumo
+    title_pre: "Sistemas Rails, feitos para ficar em "
+    title_mark: produção.
+    sub: Cerca de 9 anos construindo e mantendo sistemas web em produção de ponta a ponta, principalmente em Ruby on Rails com React, Sidekiq e PostgreSQL. Rodo esses sistemas em Docker e mantenho sistemas legados que estão no ar há 14 a 16 anos.
+    cta_work: Ver projetos
+    cta_cv: Baixar CV
+    cta_contact: Fale comigo
+    spec:
+      - [Função, Engenheiro full-stack sênior]
+      - [Onde, "Fortaleza, Brasil"]
+      - [Fuso horário, "UTC−3, atende EUA, Canadá e Europa"]
+      - [Inglês, B2/C1]
+      - [Stack principal, "Rails, React, PostgreSQL"]
+      - [Aviso prévio, "15 dias, negociável"]
+      - [Disponível para, Contrato remoto como PJ]
+  figures:
+    - { num: "6.000+", label: reuniões por mês na plataforma de atendimento por vídeo que mantenho na Prefeitura de Fortaleza }
+    - { num: "−91%", label: "de vulnerabilidades, de 4.500 para cerca de 400, sem nenhuma crítica ou alta" }
+    - { num: "~150", label: "usuários no sistema de priorização de demandas que construí, com protótipo em cerca de 2 dias" }
+    - { num: "~6", label: estagiários que mentorei no time de Rails }
+  stack:
+    kicker: Stack
+    title: Com o que eu entrego.
+    intro: Rails é minha stack principal. O resto é o que uso para publicar, testar e proteger.
+    rows:
+      - { label: Ecossistema principal, name: Ruby on Rails, items: [Ruby on Rails, Hotwire, Sidekiq, Redis, APIs REST, Integrações com terceiros], note: Hotwire há mais de 4 anos. }
+      - { label: Front-end, name: React e TypeScript, items: [React, TypeScript, JavaScript, Node.js, Bootstrap], note: Criei o design system que as interfaces do time seguem. }
+      - { label: Também em produção, name: Elixir / Phoenix, items: [Elixir, Phoenix, LiveView, Kotlin], note: "Três sistemas em produção, incluindo um jogo Android na Google Play." }
+      - { label: Dados, name: Relacional e espacial, items: [PostgreSQL, PostGIS, Oracle, MySQL] }
+      - { label: Infraestrutura, name: Contêineres e pipelines, items: [Docker, Red Hat OpenShift, Kubernetes, Helm, GitLab CI/CD, Jenkins] }
+      - { label: Qualidade e segurança, name: Testes e verificações, items: [Trivy, k6, OpenAPI / Swagger, Kibana, Keycloak / OAuth2, TDD] }
+      - { label: Com IA, name: Ferramentas do dia a dia, items: [Claude Code, Codex], note: "Uso para corrigir CVEs, criar protótipos e escrever testes unitários para código legado. Estudo AI Engineering: avaliação, engenharia de prompt, RAG e agentes." }
+      - { label: Como eu trabalho, name: Práticas, items: [Code review, Mentoria, Comunicação com stakeholders, Manutenção de legado] }
+  experience:
+    kicker: Experiência
+    title: Nove anos em produção.
+    intro: Primeiro apps mobile como freelancer, depois sistemas para órgãos do estado e, desde 2020, o time de Rails da Prefeitura de Fortaleza.
+    now: atual
+    jobs:
+      - company: Prefeitura de Fortaleza
+        from: "2020.09"
+        role: Engenheiro Full-Stack Sênior / Arquiteto do time de Rails
+        summary: Atuo como analista, desenvolvedor e arquiteto em 5+ aplicações Rails e 3 aplicações React na Secretaria de Finanças. Tomo as decisões técnicas do time e explico essas decisões aos desenvolvedores. Também apoio o líder técnico e já mentorei cerca de 6 estagiários.
+        points:
+          - Reduzi as vulnerabilidades de 4.500 para cerca de 400, sem nenhuma crítica ou alta. Levantei dados dos sistemas do time, apresentei um plano de correção à área de negócio e consegui a aprovação. Três sistemas já foram concluídos.
+          - Construí um sistema de priorização de demandas integrado à API do Jira, para que usuários sem licença do Jira priorizem e comentem demandas. O protótipo levou cerca de 2 dias e hoje o sistema tem cerca de 150 usuários.
+          - Escrevi testes de carga com k6 para a API de venda de ingressos. Eles mostraram que o servidor era pequeno demais, então migrei a API para o OpenShift com Kubernetes e Helm.
+          - Mantenho a plataforma de atendimento por vídeo, com 6.000 a 6.500 reuniões por mês. Ela roda em Rails, 2 apps React, Node.js e um Jitsi hospedado por nós. Passei os apps React do modo de desenvolvimento para builds de produção.
+          - Introduzi a primeira documentação OpenAPI da empresa, coloquei as aplicações Rails em Docker e montei pipelines no GitLab com testes, lint e verificação de imagens com Trivy.
+          - Mantenho sistemas de 14 a 16 anos, incluindo uma plataforma geoespacial com Oracle, PostGIS e MapServer, e uso IA para criar testes antes da migração.
+          - Construí um serviço interno de QR Code em Quarkus, usado em todos os documentos da secretaria.
+        tools: [Rails, React, Node.js, Sidekiq, Redis, PostgreSQL, Oracle, Docker, OpenShift, Helm, GitLab CI/CD, Trivy, k6]
+      - company: Lampp-IT
+        from: "2019.04"
+        to: "2020.08"
+        role: Desenvolvedor Full-Stack
+        summary: Construí sistemas web e mobile para órgãos do governo do estado.
+        points:
+          - Usei Rails com Sidekiq e Redis para processamento em segundo plano de alto volume.
+          - Construí um app de alerta de emergência para autoridades que registrava localização, áudio, fotos e vídeo.
+          - Aumentei a cobertura de testes unitários em três projetos que começaram abaixo de 30%.
+        tools: [Rails, Sidekiq, Redis, React, Node.js, Java, Flutter, Jenkins]
+      - company: Rubert Tecnologia
+        from: "2018.11"
+        to: "2019.04"
+        role: Desenvolvedor Júnior
+        points:
+          - Construí a plataforma de uma grande feira de negócios. Os expositores registravam negócios em um app Android em React Native, com uma API Rails por trás.
+          - Raspberry Pi mostravam os resultados em 6 a 7 telões e atualizavam a cada 30 segundos.
+          - Propus adotar Docker e React, e o time concordou.
+        tools: [Rails, React, React Native, Docker, Raspberry Pi]
+      - company: 3IT Consultoria
+        from: "2018.01"
+        to: "2018.10"
+        role: Estagiário, depois Desenvolvedor Júnior
+        points:
+          - Mantive aplicações Rails, AngularJS e Angular com PostgreSQL.
+          - Construí uma versão mobile em Ionic do sistema web sobre a API Rails, com upload por streaming para arquivos grandes.
+        tools: [Rails, Angular, Ionic, PostgreSQL, PHP]
+      - company: Freelancer
+        from: "2016.09"
+        to: "2018.02"
+        role: Desenvolvedor Mobile
+        points:
+          - Construí três apps em Ionic com outro desenvolvedor, para uma clínica, uma locadora de carros e um negócio de cupons. No app da clínica também fizemos o back-end em PHP e um dashboard em Angular.
+        tools: [Ionic, Angular, PHP]
+    education_label: Formação
+    education:
+      - { when: "2022", what: Especialização em Engenharia de Software Ágil }
+      - { when: "2019", what: Graduação de quatro anos }
+  projects:
+    kicker: Projetos
+    title: Construídos, entregues, ainda no ar.
+    intro: Quatro trabalhos em produção hoje.
+    items:
+      - { where: Prefeitura de Fortaleza, name: Correção de vulnerabilidades, text: "Corrigi CVEs na plataforma de atendimento por vídeo e nos sistemas mais importantes do time. Priorizei os sistemas com dados, e a área de negócio aprovou o plano.", num: "−91%", num_label: "de achados, sem nenhum crítico ou alto", tools: [Trivy, Rails, React, Node.js, Com IA] }
+      - { where: Prefeitura de Fortaleza, name: Priorização de demandas com a API do Jira, text: "Usuários sem licença do Jira priorizam e comentam demandas aqui. Uma pessoa da área de negócio atua como product owner, e eu adiciono funcionalidades conforme os usuários pedem.", num: "~150", num_label: usuários em produção, tools: [Rails, PostgreSQL, Sidekiq, Redis, Keycloak, API do Jira] }
+      - { where: Prefeitura de Fortaleza, name: Plataforma de atendimento por vídeo, text: "Cidadãos e empresas se reúnem por vídeo em um Jitsi hospedado por nós. Eu mantenho a plataforma e passei os apps React para builds de produção.", num: "6.000+", num_label: reuniões por mês, tools: [Rails, React, Node.js, Jitsi, WebRTC] }
+      - { where: Projeto próprio, name: Futebol de Prego, text: "Um jogo Android em Kotlin com back-end em Elixir. É um dos meus três sistemas Elixir/Phoenix em produção, ao lado de um SaaS de gestão de igrejas e de uma plataforma de eventos entregue sob contrato.", num: "~100", num_label: jogadores na Google Play, tools: [Kotlin, Elixir, Phoenix, PostgreSQL] }
+  writing:
+    kicker: Escrita
+    title: Notas recentes.
+    all: Todos os posts
+  contact:
+    kicker: Contato
+    title: Precisa de um desenvolvedor Rails PJ?
+    text: Gosto de trabalhar em sistemas que já estão em produção, com times que se importam com testes. Trabalho remoto do Brasil, como PJ.
+    copy: Copiar
+    open: Abrir
+    download: Baixar
+    email: E-mail
+    phone: Telefone / WhatsApp
+    cv: CV
+    cv_note: PDF, em inglês
