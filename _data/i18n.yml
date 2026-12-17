@@ -3,11 +3,12 @@ en:
   html_lang: en
   locale: en-US
   label: English
+  title: "Allef Gomes, Senior Full-Stack Engineer (Ruby on Rails, React)"
   base: ""
-  description: Allef Gomes — Senior Software Engineer (Full-Stack). Ruby on Rails, Elixir/Phoenix, React, real-time systems in production.
-  role: Senior Software Engineer · Full-Stack · Brazil
+  description: Allef Gomes is a senior full-stack engineer working in Ruby on Rails and React, with about 9 years of production web systems. He works remotely from Brazil as a contractor.
+  role: Senior Full-Stack Engineer · Ruby on Rails and React · Brazil
   switch_label: Language
-  copied: Copied ✓
+  copied: Copied
   nav:
     stack: Stack
     experience: Experience
@@ -21,7 +22,7 @@ en:
   blog:
     kicker: Blog
     title: Notes from production.
-    intro: What I learn day to day — Elixir, Rails, Docker, servers and the occasional talk.
+    intro: "What I learn day to day: Elixir, Rails, Docker, servers and the occasional talk."
     read_post: Read post
     min_read: min read
     empty: No posts yet.
@@ -31,6 +32,8 @@ en:
     newer: Newer →
     all: ← All posts
     more: More posts
+    date: Published
+    length: Length
   tags:
     kicker: Tags
     title: Browse by topic.
@@ -40,11 +43,12 @@ pt:
   html_lang: pt-BR
   locale: pt-BR
   label: Português
+  title: "Allef Gomes, Engenheiro Full-Stack Sênior (Ruby on Rails, React)"
   base: /pt
-  description: Allef Gomes — Engenheiro de Software Sênior (Full-Stack). Ruby on Rails, Elixir/Phoenix, React e sistemas em tempo real em produção.
-  role: Engenheiro de Software Sênior · Full-Stack · Brasil
+  description: Allef Gomes é engenheiro full-stack sênior em Ruby on Rails e React, com cerca de 9 anos de sistemas web em produção. Trabalha remoto do Brasil, como PJ.
+  role: Engenheiro Full-Stack Sênior · Ruby on Rails e React · Brasil
   switch_label: Idioma
-  copied: Copiado ✓
+  copied: Copiado
   nav:
     stack: Stack
     experience: Experiência
@@ -58,7 +62,7 @@ pt:
   blog:
     kicker: Blog
     title: Notas de produção.
-    intro: O que aprendo no dia a dia — Elixir, Rails, Docker, servidores e uma palestra de vez em quando.
+    intro: "O que aprendo no dia a dia: Elixir, Rails, Docker, servidores e uma palestra de vez em quando."
     read_post: Ler post
     min_read: min de leitura
     empty: Nenhum post ainda.
@@ -68,6 +72,8 @@ pt:
     newer: Próximo →
     all: ← Todos os posts
     more: Mais posts
+    date: Publicado
+    length: Leitura
   tags:
     kicker: Tags
     title: Navegue por tema.

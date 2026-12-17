@@ -1,4 +1,144 @@
 ---
 layout: default
 ---
-{{ content }}
+{%- include lang.html -%}
+{%- assign p = site.data.portfolio[lang] -%}
+{%- assign posts = site.posts | where: 'lang', lang -%}
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-id rv">
+      <img src="{{ site.baseurl }}/assets/img/{{ site.author-img }}" alt="{{ site.author }}" width="72" height="72">
+      <div><p class="hero-name">{{ site.author }}</p><p class="kicker"><b>000</b> {{ p.hero.eyebrow }}</p></div>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1 class="hero-title rv">{{ p.hero.title_pre }}<mark>{{ p.hero.title_mark }}</mark>{{ p.hero.title_post }}</h1>
+        <p class="hero-sub rv">{{ p.hero.sub }}</p>
+        <div class="hero-cta rv">
+          <a class="btn solid" href="#projects">{{ p.hero.cta_work }}</a>
+          <a class="btn" href="{{ site.baseurl }}/assets/allef-gomes-cv.pdf" download>{{ p.hero.cta_cv }}</a>
+          <a class="btn" href="#contact">{{ p.hero.cta_contact }}</a>
+        </div>
+      </div>
+      <dl class="spec rv">
+        <div class="spec-head">{{ p.hero.spec_head }}</div>
+        {%- for row in p.hero.spec %}
+        <div><dt>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="figures">
+      {%- for f in p.figures %}
+      <li class="rv"><b>{{ f.num }}</b><span>{{ f.label }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker"><b>001</b> {{ p.stack.kicker }}</p><h2 class="h2 rv">{{ p.stack.title }}</h2></div>
+      <p class="rv">{{ p.stack.intro }}</p>
+    </div>
+    <ol class="ledger">
+      {%- for row in p.stack.rows %}
+      <li class="line rv">
+        <small>{{ row.label }}</small>
+        <h3>{{ row.name }}</h3>
+        <div>
+          <ul class="tags">{% for i in row.items %}<li class="tag">{{ i }}</li>{% endfor %}</ul>
+          {%- if row.note %}<p>{{ row.note }}</p>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker"><b>002</b> {{ p.experience.kicker }}</p><h2 class="h2 rv">{{ p.experience.title }}</h2></div>
+      <p class="rv">{{ p.experience.intro }}</p>
+    </div>
+    <ol class="ledger jobs">
+      {%- for job in p.experience.jobs %}
+      <li class="line job rv">
+        <div class="when"><b>{{ job.company }}</b><span>{{ job.from }}</span><span{% unless job.to %} class="now"{% endunless %}>{{ job.to | default: p.experience.now }}</span></div>
+        <div>
+          <h3>{{ job.role }}</h3>
+          {%- if job.summary %}<p>{{ job.summary }}</p>{% endif %}
+          <ul class="points">{% for pt in job.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+        </div>
+        <ul class="tags">{% for tl in job.tools %}<li class="tag">{{ tl }}</li>{% endfor %}</ul>
+      </li>
+      {%- endfor %}
+    </ol>
+    <dl class="edu rv">
+      <dt>{{ p.experience.education_label }}</dt>
+      {%- for e in p.experience.education %}
+      <dd><small>{{ e.when }}</small><b>{{ e.what }}</b>{% if e.where %}<span>{{ e.where }}</span>{% endif %}</dd>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker"><b>003</b> {{ p.projects.kicker }}</p><h2 class="h2 rv">{{ p.projects.title }}</h2></div>
+      <p class="rv">{{ p.projects.intro }}</p>
+    </div>
+    <ol class="projects">
+      {%- for pr in p.projects.items %}
+      <li class="proj rv">
+        <small>{{ pr.where }}</small>
+        <h3>{{ pr.name }}</h3>
+        <p>{{ pr.text }}</p>
+        <div class="impact"><b>{{ pr.num }}</b><span>{{ pr.num_label }}</span></div>
+        <ul class="tags">{% for tl in pr.tools %}<li class="tag">{{ tl }}</li>{% endfor %}</ul>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="writing">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker"><b>004</b> {{ p.writing.kicker }}</p><h2 class="h2 rv">{{ p.writing.title }}</h2></div>
+      <p class="rv"><a class="btn" href="{{ site.baseurl }}{{ base }}/blog/">{{ p.writing.all }}</a></p>
+    </div>
+    <ol class="ledger posts-mini">
+      {%- for post in posts limit: 4 %}
+      <li class="row rv">
+        <a href="{{ post.url | prepend: site.baseurl }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+          <div><h3>{{ post.title }}</h3>{% if post.description %}<p>{{ post.description }}</p>{% endif %}</div>
+        </a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="kicker"><b>005</b> {{ p.contact.kicker }}</p>
+    <h2 class="h2 rv">{{ p.contact.title }}</h2>
+    <div class="contact-grid">
+      <p class="rv">{{ p.contact.text }}</p>
+      <dl class="contact-list rv">
+        <div><dt>{{ p.contact.email }}</dt><dd>{{ site.social-email }}</dd><button type="button" class="btn sm" data-copy="{{ site.social-email }}">{{ p.contact.copy }}</button></div>
+        <div><dt>{{ p.contact.phone }}</dt><dd>{{ site.social-phone }}</dd><button type="button" class="btn sm" data-copy="{{ site.social-phone }}">{{ p.contact.copy }}</button></div>
+        <div><dt>{{ p.contact.cv }}</dt><dd>{{ p.contact.cv_note }}</dd><a class="btn sm" href="{{ site.baseurl }}/assets/allef-gomes-cv.pdf" download>{{ p.contact.download }}</a></div>
+        <div><dt>LinkedIn</dt><dd>linkedin.com/in/{{ site.social-linkedin }}</dd><a class="btn sm" href="https://www.linkedin.com/in/{{ site.social-linkedin }}/" target="_blank" rel="noopener">{{ p.contact.open }}</a></div>
+        <div><dt>GitHub</dt><dd>github.com/{{ site.social-github }}</dd><a class="btn sm" href="https://github.com/{{ site.social-github }}" target="_blank" rel="noopener">{{ p.contact.open }}</a></div>
+      </dl>
+    </div>
+  </div>
+</section>

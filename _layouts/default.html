@@ -1,28 +1,19 @@
 {%- include lang.html -%}
-{%- if page.layout == 'portfolio' -%}{%- assign page_kind = 'portfolio' -%}{%- else -%}{%- assign page_kind = 'blog' -%}{%- endif -%}
-{%- if page_kind == 'portfolio' -%}{%- assign home = '#top' -%}{%- else -%}{%- assign home = base | append: '/' -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ t.html_lang }}" data-locale="{{ t.locale }}" data-copied="{{ t.copied }}">
 {% include head.html %}
 <body>
 
-<div class="bg-fx" aria-hidden="true"><div class="blob a"></div><div class="blob b"></div><div class="grain"></div></div>
-
 <header class="nav">
   <div class="wrap">
-    <a class="mark" href="{{ site.baseurl }}{{ home }}" aria-label="{{ site.author }}, {{ t.nav.top }}"><i>AG</i>{{ site.author }}</a>
+    <a class="mark" href="{{ site.baseurl }}{{ base }}/" aria-label="{{ site.author }}, {{ t.nav.top }}"><i>AG</i>{{ site.author }}</a>
     <ul>
-      {%- if page_kind == 'portfolio' %}
-      <li><a href="#stack"><span>01</span>{{ t.nav.stack }}</a></li>
-      <li><a href="#experience"><span>02</span>{{ t.nav.experience }}</a></li>
-      <li><a href="#projects"><span>03</span>{{ t.nav.projects }}</a></li>
-      <li><a href="#contact"><span>04</span>{{ t.nav.contact }}</a></li>
-      <li><a href="{{ site.baseurl }}{{ base }}/blog/"><span>05</span>{{ t.nav.blog }}</a></li>
-      {%- else %}
-      <li><a href="{{ site.baseurl }}{{ base }}/"><span>01</span>{{ t.nav.portfolio }}</a></li>
-      <li><a href="{{ site.baseurl }}{{ base }}/blog/"{% if page.collection == 'posts' or page.url contains '/blog/' %} aria-current="page"{% endif %}><span>02</span>{{ t.nav.blog }}</a></li>
-      <li><a href="{{ site.baseurl }}{{ base }}/tags/"{% if page.url contains '/tags/' %} aria-current="page"{% endif %}><span>03</span>{{ t.nav.tags }}</a></li>
-      {%- endif %}
+      {%- assign home = site.baseurl | append: base | append: '/' %}
+      <li><a href="{{ home }}#stack"><span>001</span>{{ t.nav.stack }}</a></li>
+      <li><a href="{{ home }}#experience"><span>002</span>{{ t.nav.experience }}</a></li>
+      <li><a href="{{ home }}#projects"><span>003</span>{{ t.nav.projects }}</a></li>
+      <li><a href="{{ home }}blog/"{% if page.collection == 'posts' or page.url contains '/blog/' %} aria-current="page"{% endif %}><span>004</span>{{ t.nav.blog }}</a></li>
+      <li><a href="{{ home }}tags/"{% if page.url contains '/tags/' %} aria-current="page"{% endif %}><span>&middot;</span>{{ t.nav.tags }}</a></li>
     </ul>
     <div class="nav-end">
       <nav class="lang" aria-label="{{ t.switch_label }}">
@@ -34,7 +25,7 @@
         <a href="{{ site.baseurl }}{{ page.url }}" aria-current="true" lang="pt-BR" data-set-lang="pt" title="Português">PT</a>
         {%- endif %}
       </nav>
-      <a class="btn sm solid magnetic" href="{% if page_kind == 'portfolio' %}#contact{% else %}{{ site.baseurl }}{{ base }}/#contact{% endif %}">{{ t.nav.cta }}</a>
+      <a class="btn sm solid" href="{{ site.baseurl }}{{ base }}/#contact">{{ t.nav.cta }}</a>
     </div>
   </div>
   <div class="progress" id="progress"></div>
